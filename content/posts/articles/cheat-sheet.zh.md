@@ -117,6 +117,11 @@ hermes sessions stats
 # 导出会话历史
 hermes sessions export history.jsonl
 hermes sessions export history.html --format html
+
+# Delete a specific session (with confirmation)
+hermes sessions delete 20250305_091523_a1b2c3d4
+# Delete without confirmation
+hermes sessions delete 20250305_091523_a1b2c3d4 --yes
 ```
 
 ## Keyboard shortcuts

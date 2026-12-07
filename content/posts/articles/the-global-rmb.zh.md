@@ -1,8 +1,8 @@
 ---
 title: "从人民币到国际人民币"
 date: 2026-10-21T15:59:28+08:00
-draft: false
-tags: ["monetary-policy", "economy", "capital", "rmb", "investing"]
+draft: true
+tags: ["monetary-policy", "economy", "capital", "cycle", "investing"]
 categories: ["notes"]
 authors:
 - "leehyon"
