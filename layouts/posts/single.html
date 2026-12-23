@@ -21,7 +21,9 @@
             {{- end }}
              | <span>{{ .WordCount }} {{ i18n "words" }} {{ .ReadingTime }} {{ i18n "minutes" }}</span>
           {{- end }}
+          {{- if .Site.Params.enableComments }}
            | <span class="remark42__counter" data-url="{{ .Permalink }}">0</span> {{ i18n "comments" }}
+          {{- end }}
            | {{ .Date.Format (.Site.Params.dateFormatToUse | default "2006-01-02") }}
           {{- with .Params.categories }}
              | {{ i18n "in_category" }}{{ " " }}
@@ -92,6 +94,8 @@
     {{ end }}
   {{ end }}
   <!-- Comments -->
-  {{ partial "remark42.html" . }}
+  {{- if .Site.Params.enableComments }}
+    {{ partial "remark42.html" . }}
+  {{- end }}
 </div>
 {{ end }}

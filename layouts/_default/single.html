@@ -18,10 +18,9 @@
 <div class="container content">
   {{ .Content }}
 
-  {{- /* Comments — opt-in via front matter `comments: true`.
-       Default off for static pages; posts/single.html loads remark42
-       unconditionally. */ -}}
-  {{- if .Params.comments -}}
+  {{- /* Comments — opt-in via front matter `comments: true`, gated by the
+       site-level `enableComments` parameter in hugo.toml. */ -}}
+  {{- if and .Site.Params.enableComments .Params.comments -}}
     {{ partial "remark42.html" . }}
   {{- end -}}
 </div>

@@ -1,4 +1,4 @@
-baseURL = 'https://www.kohsruhe.com/'
+baseURL = 'https://legacy.kohsruhe.com/'
 title = 'Kohsruhe'
 theme = 'den'
 
@@ -56,6 +56,7 @@ titleCaseStyle = 'none'
   showMenuLanguages = true
 
   autoLoadComments = false                # auto load comment when scrolling down
+  enableComments = false                  # enable Remark42 comments on posts and pages with `comments: true`
 
   # paginate style, default use numbered pagination links
   # if true, use original "Previous" and "Next" links.
